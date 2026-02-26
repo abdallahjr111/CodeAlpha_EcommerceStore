@@ -1,0 +1,126 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: helvetica, sans-serif;
+}
+
+#header {
+    background: #5993bb;
+    padding: 10px 20px;
+    border-bottom: 1px solid #ccc;
+    overflow: hidden;
+    color: #fff;
+}
+
+#header .logo {
+    float: left;
+    font-size: 20px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#header .cart-info {
+    float: right;
+    margin-left: 20px;
+}
+
+#header .cart-info a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#header .user-info {
+    float: right;
+}
+
+#header .user-info a {
+    color: #fff;
+    text-decoration: none;
+}
+
+#content {
+    padding: 20px;
+    overflow: hidden;
+}
+
+#sidebar {
+    width: 200px;
+    float: left;
+}
+
+#main {
+    margin-left: 220px;
+}
+
+.product-list .item {
+    width: 25%;
+    float: left;
+    padding: 10px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.product-list .item img {
+    width: 100%;
+}
+
+.product-detail img {
+    width: 300px;
+    float: left;
+    margin-right: 20px;
+}
+
+.price {
+    color: #b12704;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+table.cart {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table.cart th, table.cart td {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+}
+
+table.cart img {
+    width: 100px;
+}
+
+.num {
+    text-align: right;
+}
+
+.total td {
+    font-weight: bold;
+    font-size: 18px;
+    border-top: 2px solid #333;
+}
+
+.button {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #5993bb;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.button.light {
+    background: #ccc;
+    color: #333;
+}
+
+.order-form p {
+    margin-bottom: 15px;
+}
+
+.order-info span {
+    float: right;
+}
